@@ -1,0 +1,561 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, sans-serif;
+
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+.Navbar {
+    background-color: #333333;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+
+.All {
+    display: flex;
+    align-items: center;
+}
+
+.logo a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 16px 20px;
+    display: block;
+    background-color: #009688;
+    letter-spacing: 2px;
+}
+
+.All>a {
+    text-decoration: none;
+    color: white;
+    padding: 16px 20px;
+    display: block;
+    font-size: 15px;
+}
+
+.All>a:hover {
+    background-color: black;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropbtn {
+    text-decoration: none;
+    color: white;
+    padding: 16px 20px;
+    display: block;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.dropbtn:hover {
+    background-color: black;
+}
+
+.Dropdown {
+    display: none;
+    position: absolute;
+    background-color: #333333;
+    min-width: 150px;
+    z-index: 200;
+}
+
+.Dropdown a {
+    text-decoration: none;
+    color: white;
+    padding: 12px 16px;
+    display: block;
+    font-size: 15px;
+}
+
+.Dropdown a:hover {
+    background-color: black;
+}
+
+.dropdown:hover .Dropdown {
+    display: block;
+}
+
+.Search {
+    margin-left: auto;
+}
+
+.Search a {
+    text-decoration: none;
+    color: white;
+    padding: 16px 20px;
+    display: block;
+    font-size: 18px;
+}
+
+.Search a:hover {
+    background-color: black;
+}
+
+
+.Search {
+    margin-left: auto;
+}
+
+.hamisi {
+    width: 100%;
+    box-sizing: border-box;
+    padding-top: 52px;
+
+}
+
+.photo {
+    background-image: url("image marketing/0_gjhX_J4Jz1VfPBb0.jpg");
+    background-repeat: no-repeat;
+    height: 70vh;
+    background-position: center;
+    background-size: cover;
+    /* overflow: hidden; */
+
+}
+
+.photo button {
+    margin-top: 410px;
+    margin-left: 15px;
+    border: none;
+    font-size: 27px;
+    padding-left: 5px;
+    padding-right: 5px;
+    height: 40px;
+    background-color: black;
+    color: white;
+}
+
+.photo button:hover {
+    background-color: #009688 !important;
+}
+
+.Designer {
+    display: flex;
+
+}
+
+.Web img {
+    border-radius: 50%;
+    height: 190px;
+    padding: 20px;
+    width: 190px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 140px;
+
+}
+
+.Web img:hover {
+    opacity: 0.5;
+}
+
+.Web {
+    justify-content: center;
+
+
+}
+
+.OURTEAM h1 {
+    padding-left: 630px;
+    padding-top: 50px;
+    font-weight: 400;
+}
+
+.Paraqraf {
+    padding: 40px 580px;
+    font-weight: 400;
+}
+
+.Web h2 {
+    margin-left: 150px;
+    text-align: center;
+    font-weight: 400;
+}
+
+.Web p {
+    margin-left: 150px;
+    text-align: center;
+    line-height: 3.5;
+    font-weight: 400;
+}
+
+
+.boyuk {
+    background-color: #333333 !important;
+    padding-bottom: 40px;
+    box-sizing: border-box !important;
+    width: 100%;
+
+
+}
+
+.tam img {
+    width: 100%;
+
+    object-fit: cover;
+}
+
+.OurWork {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    padding: 20px;
+
+}
+
+.tam p {
+
+    padding-left: 5px;
+    font-weight: 200;
+}
+
+.tam {
+    width: 100%;
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.tam h1 {
+    font-weight: 200;
+}
+
+.alti {
+    width: 33%;
+}
+
+.alti h1 {
+    padding-left: 20px;
+    padding-left: 20px;
+    color: white;
+    font-weight: 200;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.alti p {
+    padding-left: 20px;
+    color: white;
+    font-weight: 200;
+    padding-top: 20px;
+    width: 100%;
+
+}
+
+
+
+.Toplu {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    text-align: center;
+    margin: auto;
+
+
+
+}
+
+.PRICING {
+    margin-top: 40px;
+    width: 100%;
+    gap: 20px;
+
+}
+
+.PRICING h1 {
+    text-align: center;
+    font-weight: 200;
+    margin-top: 20px;
+}
+
+.Old {
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 25px;
+
+}
+
+.Basic {
+    background-color: aqua;
+    width: 33%;
+    margin-left: 10px;
+    margin-right: 10px;
+
+
+
+}
+
+.tam {
+    width: 33%;
+
+
+}
+
+.Pro {
+    background-color: white;
+    width: 33%;
+    border: 1px solid #ddd;
+
+
+}
+
+.Pro p {
+    padding-bottom: 30px;
+    padding-top: 22px;
+
+}
+
+.Pro button {
+    display: inline-block;
+    background-color: #009688 !important;
+    border-style: none;
+    font-size: 16px;
+    cursor: pointer;
+    white-space: nowrap;
+    text-align: center;
+    padding: 10px 24px
+}
+
+.Pro i {
+
+    font-size: 22px;
+    padding-right: 20px;
+
+}
+
+.Pro h1 {
+    font-size: 20px;
+    padding-top: 10px;
+
+}
+
+.Basic p {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 30px;
+    padding-top: 22px;
+
+
+}
+
+
+.Basic {
+    background-color: white;
+    border: 1px solid #ddd;
+}
+
+.Pro p {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 30px;
+
+}
+
+.ikinci {
+    font-size: 25px;
+    padding: 35px 0;
+    background-color: black;
+    color: white;
+
+}
+
+.ucuncu {
+
+    font-size: 25px;
+    padding: 35px 0;
+    background-color: #8a8989 !important;
+    color: white
+}
+
+.yeni {
+    background-color: rgb(235, 232, 232) !important;
+    padding-bottom: 50px;
+    padding-top: 20px;
+}
+
+.Basic button {
+    display: inline-block;
+    background-color: #009688 !important;
+    border-style: none;
+    font-size: 16px;
+    cursor: pointer;
+    white-space: nowrap;
+    text-align: center;
+    padding: 10px 24px
+}
+
+.Basic i {
+    font-size: 22px;
+    padding-right: 20px;
+
+}
+
+.Basic h1 {
+    font-size: 20px;
+    padding-top: 10px;
+    font-weight: 200;
+
+}
+
+.yeni i {
+    color: white;
+}
+
+.yeni button {
+    color: white;
+}
+
+
+
+.contact {
+    margin-top: 40px;
+}
+
+.us {
+    display: flex;
+
+}
+
+.address {
+    margin-left: 28px;
+    margin-top: 20px;
+}
+
+.address h1 {
+    font-size: 25px;
+    font-weight: 100;
+    padding-bottom: 25px;
+
+}
+
+.address h4 {
+    font-weight: 100;
+    padding-bottom: 15px;
+
+}
+
+.address h1::after {
+    content: "";
+    display: block;
+    width: 140px;
+    background: #009688;
+    height: 6px;
+}
+
+.swing {
+    padding-bottom: 12px;
+}
+
+.address i {
+    padding-top: 13px;
+    font-size: 23px;
+    color: #009688;
+
+
+
+}
+
+.address p {
+    font-size: 18px;
+}
+
+.cup {
+    margin-left: 370px;
+    box-sizing: border-box;
+
+
+
+
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid color grey;
+    width: 700px;
+    border: 1px solid white;
+
+
+
+}
+
+.cup input {
+    border: none;
+    border-bottom: 1px solid rgb(192, 188, 188);
+    font-size: 20px;
+    padding-bottom: 35px;
+    padding-top: 25px;
+    padding-left: 6px;
+
+}
+
+.red button {
+    margin-left: 660px;
+}
+
+.red input {
+    padding-top: 3px;
+}
+
+.map {
+    margin-top: 70px;
+}
+
+.map img {
+    width: 100%;
+    object-fit: cover;
+
+}
+
+footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: black;
+
+
+
+}
+
+footer h2 {
+    padding-top: 30px;
+    font-weight: 200;
+    color: white;
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+
+
+
+footer i {
+
+    color: white;
+    font-size: 35px;
+    padding-bottom: 6px;
+    background-color: #009688;
+    padding-top: 6px;
+}
+
+footer p {
+    color: white;
+    height: 200px;
+    font-size: 20px;
+    padding-top: 10px;
+}
+
+footer a {
+    color: white;
+}
